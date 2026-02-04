@@ -1,0 +1,2 @@
+# ClipboardMonitor
+实时监控剪贴板更新，并将最新复制的信息上传到服务器的Android程序
